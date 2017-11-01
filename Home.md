@@ -19,11 +19,11 @@ Welcome to the CampusCardConsumptionSystem wiki!
 
    1. CardManagementSystem是系统的登录界面，在数据库里面专门有一个表用来更新登录密码，你可以进行修改密码的操作。如下图：
 
-  ![Login](https://thumbnail0.baidupcs.com/thumbnail/10d8b73df8e8a1b228775bdccd5986a2?fid=559684340-250528-505808993990257&time=1507600800&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-Zs5EJUw8XR1irbBep6FepgW1WtM%3d&expires=8h&chkbd=0&chkv=0&dp-logid=6550138224181138415&dp-callid=0&size=c10000_u10000&quality=90&vuk=559684340&ft=image)
+  ![Login](http://oyqo0q1a2.bkt.clouddn.com/Login.png)
  
    2. HomeScreen就是系统的主操作界面了，当没有人贴上卡时，你可以进行查询全部用户、按姓名和学号查找等操作；当你按下连接下位机的按钮，就可以进行刷卡消费了，当下位机识别到卡号，将数据通过wifi上传上位机并在数据库内部进行已存卡号匹配，然后将对应信息显示在相应位置，之后就可以进行其他的诸如充值、注销、挂号等操作，还可以打印消费报表，主界面如下图：
 
-  ![Home](https://thumbnail0.baidupcs.com/thumbnail/a97722a364d8661ef67b6046572914d3?fid=559684340-250528-151853759690445&time=1507600800&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-YZgbGFpeynXxINiYYcvh2ALz6hU%3d&expires=8h&chkbd=0&chkv=0&dp-logid=6550138224181138415&dp-callid=0&size=c10000_u10000&quality=90&vuk=559684340&ft=image)
+  ![Home](http://oyqo0q1a2.bkt.clouddn.com/Home.png)
 
    3. 其它的文件夹就分别放着串口通信通过GSM发送报警短信、数据库操作、生成pdf动态报表的相应代码的操作。
 
