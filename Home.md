@@ -17,7 +17,7 @@ Welcome to the Campus-Card-Consumption-System wiki!
 
   （3）src文件夹里面放的java源码：
 
-   1. CardManagementSystem是系统的登录界面，在数据库里面专门有一个表用来更新登录密码，你可以进行修改密码的操作。如下图：
+   1. Card-Management-System是系统的登录界面，在数据库里面专门有一个表用来更新登录密码，你可以进行修改密码的操作。如下图：
 
   ![Login](./img/Login.png)
  
